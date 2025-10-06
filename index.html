@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LaFemme Hostels</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<nav class="nav" role="navigation" aria-label="Main navigation">
+	<div class="container" style="display:flex;justify-content:space-between;align-items:center">
+		<div class="brand">LaFemme Hostels</div>
+		<ul class="nav-links">
+			<li><a href="#home">Home</a></li>
+			<li><a href="#about">About Us</a></li>
+			<li><a href="#contact">Contact Us</a></li>
+			<li><a href="book.php">Book Now</a></li>
+			<li><a href="login.php">Login</a></li>
+		</ul>
+	</div>
+</nav>
+
+
+<header id="home" class="hero">
+	<div class="container hero-inner">
+		<div class="hero-copy">
+			<h1>Welcome to LaFemme Hostels</h1>
+			<p class="lead">Comfortable, secure and feminine student living in Nairobi. Cozy rooms, friendly staff and a supportive community.</p>
+			<div class="hero-cta">
+				<a class="btn" href="book.php">Book Now</a>
+				<a class="btn btn-outline" href="#about">Learn More</a>
+			</div>
+		</div>
+		<div class="hero-media" aria-hidden="true">
+			<img src="images/hero.svg" alt="Photo of LaFemme interior" loading="lazy"/>
+		</div>
+	</div>
+</header>
+
+<main>
+		<section id="about" class="band band--light">
+			<div class="about-inner">
+				<div class="container" style="display:flex;align-items:center;gap:36px">
+					<div class="about-copy" style="flex:1">
+						<h2>About Us</h2>
+						<p>LaFemme Hostels offers safe and comfortable accommodation for female students. We provide easy booking, clear billing and a resident dashboard. Our properties focus on security, cleanliness and a calm study-friendly atmosphere.</p>
+						<p class="small">We prioritize safety, study-friendly spaces, and supportive staff. Monthly rent options and flexible check-in dates make it easy to move in.</p>
+					</div>
+					<div class="services" style="flex:1" aria-labelledby="services-heading">
+						<h3 id="services-heading">Services we offer</h3>
+						<div class="services-grid services-grid--large">
+							<div class="service">
+								<img src="images/icon-security.svg" alt="Shield icon for security" loading="lazy" />
+								<div>
+									<h4>24/7 Security</h4>
+									<p class="small">Secure access and on-site staff to keep you safe.</p>
+								</div>
+							</div>
+							<div class="service">
+								<img src="images/icon-wifi.svg" alt="WiFi icon" loading="lazy" />
+								<div>
+									<h4>Free Wi-Fi</h4>
+									<p class="small">Reliable internet for online classes and research.</p>
+								</div>
+							</div>
+							<div class="service">
+								<img src="images/icon-laundry.svg" alt="Laundry icon" loading="lazy" />
+								<div>
+									<h4>Laundry</h4>
+									<p class="small">On-site laundry services for convenience.</p>
+								</div>
+							</div>
+							<div class="service">
+								<img src="images/icon-meal.svg" alt="Meal icon" loading="lazy" />
+								<div>
+									<h4>Meal Plans</h4>
+									<p class="small">Optional meal plans to make life easier.</p>
+								</div>
+							</div>
+							<div class="service">
+								<img src="images/icon-study.svg" alt="Study icon" loading="lazy" />
+								<div>
+									<h4>Study Rooms</h4>
+									<p class="small">Quiet study areas and group rooms.</p>
+								</div>
+							</div>
+							<div class="service">
+								<img src="images/icon-cleaning.svg" alt="Cleaning icon" loading="lazy" />
+								<div>
+									<h4>Housekeeping</h4>
+									<p class="small">Regular cleaning services available.</p>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+			<div class="features container">
+				<div class="features-grid">
+					<div class="feature card">
+						<h4>Secure compounds</h4>
+						<p class="small">Controlled entry, CCTV and on-site staff for peace of mind.</p>
+					</div>
+					<div class="feature card">
+						<h4>Supportive community</h4>
+						<p class="small">Events, notice boards and resident groups to help you connect.</p>
+					</div>
+					<div class="feature card">
+						<h4>Flexible stays</h4>
+						<p class="small">Short and long-term booking options to suit your schedule.</p>
+					</div>
+				</div>
+			</div>
+		</section>
+
+	<section id="rooms" class="section">
+		<h2>Rooms overview</h2>
+			<div class="room-grid">
+				<article class="card room-card">
+					<img src="images/single_room.jpeg" alt="Single room" />
+					<h3>Single Room</h3>
+					<p class="small">One bed, cozy and private.</p>
+					<p>Rent: KES 8,000/month</p>
+					<div style="margin-top:8px"><a class="btn" href="book.php?room=Single&price=8000">Book Now</a></div>
+				</article>
+				<article class="card room-card">
+					<img src="images/double_room.jpeg" alt="Double room" />
+					<h3>Double Room</h3>
+					<p class="small">Two beds, shared or private use.</p>
+					<p>Rent: KES 12,000/month</p>
+					<div style="margin-top:8px"><a class="btn" href="book.php?room=Double&price=12000">Book Now</a></div>
+				</article>
+				<article class="card room-card">
+					<img src="images/executive_room.jpeg" alt="Executive room" />
+					<h3>Executive Room</h3>
+					<p class="small">Large room with extra space.</p>
+					<p>Rent: KES 18,000/month</p>
+					<div style="margin-top:8px"><a class="btn" href="book.php?room=Executive&price=18000">Book Now</a></div>
+				</article>
+				<article class="card room-card">
+					<img src="images/deluxe_room.jpeg" alt="Deluxe room" />
+					<h3>Deluxe Room</h3>
+					<p class="small">Spacious, premium amenities.</p>
+					<p>Rent: KES 22,000/month</p>
+					<div style="margin-top:8px"><a class="btn" href="book.php?room=Deluxe&price=22000">Book Now</a></div>
+				</article>
+				<article class="card room-card">
+					<img src="images/family_room.jpeg" alt="Family room" />
+					<h3>Family Room</h3>
+					<p class="small">Room for families, multiple beds.</p>
+					<p>Rent: KES 25,000/month</p>
+					<div style="margin-top:8px"><a class="btn" href="book.php?room=Family&price=25000">Book Now</a></div>
+				</article>
+				<article class="card room-card">
+					<img src="images/studio_room.jpeg" alt="Studio" />
+					<h3>Studio</h3>
+					<p class="small">Self-contained unit with kitchenette.</p>
+					<p>Rent: KES 30,000/month</p>
+					<div style="margin-top:8px"><a class="btn" href="book.php?room=Studio&price=30000">Book Now</a></div>
+				</article>
+			</div>
+	</section>
+
+		<section id="contact" class="section">
+			<div class="container contact-grid">
+				<div class="contact-card card">
+					<h3>Contact Us</h3>
+					<p class="small">We're here to help — reach out with questions or to arrange a viewing.</p>
+					<div style="margin-top:12px">
+						<p><strong>Email</strong><br><a href="mailto:info@lafemme-hostels.local">info@lafemme-hostels.local</a></p>
+						<p><strong>Phone</strong><br><a href="tel:+254700000000">+254 700 000000</a></p>
+					</div>
+				</div>
+
+						<!-- Help & FAQs removed per request -->
+
+						<div class="contact-card card">
+							<h3>Visit & Book a Viewing</h3>
+							<p class="small">Schedule a viewing to see the rooms in person.</p>
+							<div style="margin-top:12px"><img src="images/map-placeholder.svg" alt="Map placeholder" style="width:100%;border-radius:8px" loading="lazy"></div>
+							<div style="margin-top:10px"><a class="btn" href="book.php">Book a Viewing / Inquire</a></div>
+						</div>
+			</div>
+		</section>
+</main>
+
+
+<footer class="footer">
+<p>&copy; LaFemme Hostels</p>
+</footer>
+</body>
+</html>
